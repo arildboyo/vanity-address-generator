@@ -1,3 +1,4 @@
 target:
   chain: bitcoin
   mode: prefix
+  pattern: "bc1q"
