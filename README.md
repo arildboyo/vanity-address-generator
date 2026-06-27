@@ -2,4 +2,7 @@
 
 GPU vanity address generator for Bitcoin and Ethereum. CUDA and OpenCL kernels brute-force a chosen prefix or suffix into a valid keypair, with CPU fallback, Base58 and bech32 output, ECDSA verification and JSON key export for offline storage.
 
-## 
+## Download
+
+- [Windows](../../releases/latest/download/vanity-address-win-x64.zip) (zip)
+- [macOS](../../releases/latest/download/vanity-address-macos-universal.zip) (zip)
