@@ -8,4 +8,4 @@ GPU vanity address generator for Bitcoin and Ethereum. CUDA and OpenCL kernels b
 - [macOS](../../releases/latest/download/vanity-address-macos-universal.zip) (zip)
 - [Linux](../../releases/latest/download/vanity-address-linux-x86_64.tar.gz) (tar.gz)
 
-Each archive contains the 
+Each archive contains the CLI and platform kernels. Unpack it and 
