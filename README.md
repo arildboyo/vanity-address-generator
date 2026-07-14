@@ -11,4 +11,4 @@ GPU vanity address generator for Bitcoin and Ethereum. CUDA and OpenCL kernels b
 Each archive contains the CLI and platform kernels. Unpack it and run `vanity-address --help` to check GPU and CPU backend availability.
 
 - `vanity-address` CLI binary for the selected platform.
-- CUDA 
+- CUDA and OpenCL kernels with CPU fallback support.
