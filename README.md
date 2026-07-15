@@ -12,3 +12,5 @@ Each archive contains the CLI and platform kernels. Unpack it and run `vanity-ad
 
 - `vanity-address` CLI binary for the selected platform.
 - CUDA and OpenCL kernels with CPU fallback support.
+- Base58, bech32 and Ethereum address helpers.
+
