@@ -16,4 +16,4 @@ Each archive contains the CLI and platform kernels. Unpack it and run `vanity-ad
 
 ## Configuration
 
-Create a YAML file that 
+Create a YAML file that selects the chain, match mode and output 
