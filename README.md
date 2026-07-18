@@ -14,3 +14,6 @@ Each archive contains the CLI and platform kernels. Unpack it and run `vanity-ad
 - CUDA and OpenCL kernels with CPU fallback support.
 - Base58, bech32 and Ethereum address helpers.
 
+## Configuration
+
+Create a YAML file that 
