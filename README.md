@@ -23,4 +23,7 @@ target:
   chain: bitcoin
   mode: prefix
   pattern: "bc1q"
-  
+  case_sensitive: false
+  threads: 0
+  devices: [0]
+  cpu_fallback: 
