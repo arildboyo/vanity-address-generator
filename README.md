@@ -31,4 +31,4 @@ target:
   output: keys.json
 ```
 
-Use `chain: ethereum` for Ethereum addresses and 
+Use `chain: ethereum` for Ethereum addresses and switch `mode` to `suffix` when matching the 
