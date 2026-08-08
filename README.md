@@ -31,3 +31,4 @@ target:
   output: keys.json
 ```
 
+Use `chain: ethereum` for Ethereum addresses and 
