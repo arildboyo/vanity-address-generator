@@ -31,4 +31,4 @@ target:
   output: keys.json
 ```
 
-Use `chain: ethereum` for Ethereum addresses and switch `mode` to `suffix` when matching the 
+Use `chain: ethereum` for Ethereum addresses and switch `mode` to `suffix` when matching the end of an address. `devices` lists GPU 
