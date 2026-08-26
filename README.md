@@ -34,4 +34,5 @@ target:
 Use `chain: ethereum` for Ethereum addresses and switch `mode` to `suffix` when matching the end of an address. `devices` lists GPU indices, `threads: 0` selects an automatic worker count and `cpu_fallback: true` keeps generation running when no compatible GPU is found.
 
 - `pattern` sets the prefix or suffix text to match.
-- `case_sensitive` controls matching 
+- `case_sensitive` controls matching for Base58 and hex addresses.
+- `verify_ecdsa` 
