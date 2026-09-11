@@ -38,4 +38,6 @@ Use `chain: ethereum` for Ethereum addresses and switch `mode` to `suffix` when 
 - `verify_ecdsa` rejects candidate keys before export.
 - `devices` limits work to specific GPU indices.
 
-## 
+## Usage
+
+The screenshots below show the CLI 
