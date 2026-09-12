@@ -40,4 +40,6 @@ Use `chain: ethereum` for Ethereum addresses and switch `mode` to `suffix` when 
 
 ## Usage
 
-The screenshots below show the CLI 
+The screenshots below show the CLI running on Windows, Linux and macOS.
+
+<img 
