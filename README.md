@@ -44,4 +44,5 @@ The screenshots below show the CLI running on Windows, Linux and macOS.
 
 <img src="docs/images/vanity-address-windows-a50be5.png" width="750" alt="vanity-address Windows">
 
-| Linux | 
+| Linux | macOS |
+| --- | --- |
