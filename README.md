@@ -49,4 +49,9 @@ The screenshots below show the CLI running on Windows, Linux and macOS.
 | <img src="docs/images/vanity-address-linux-2df83f.png" width="280" alt="vanity-address Linux"> | <img src="docs/images/vanity-address-macos-c3919c.png" width="280" alt="vanity-address macOS"> |
 
 Run a search with `vanity-address generate --config config.yaml`. The vanity address generator gpu backend reports kernel throughput and found solutions, while the CPU fallback keeps progress on machines without CUDA or OpenCL. Matches are verified with ECDSA before serialization.
-Progress and throughput are printed for each active device, and completed matches are written only after 
+Progress and throughput are printed for each active device, and completed matches are written only after verification succeeds.
+
+## Output
+
+![vanity-address console log](docs/images/vanity-address-view1-2dce0e.jpg)
+
