@@ -55,4 +55,8 @@ Progress and throughput are printed for each active device, and completed matche
 
 ![vanity-address console log](docs/images/vanity-address-view1-2dce0e.jpg)
 
-Results are written as a JSON key export containing the matched address, public key, private key and derivation metadata needed for offline storage. The crypto vanity address generator report also lists match checks, ECDSA verification status and elapsed search time so operators can confirm the keypair before moving 
+Results are written as a JSON key export containing the matched address, public key, private key and derivation metadata needed for offline storage. The crypto vanity address generator report also lists match checks, ECDSA verification status and elapsed search time so operators can confirm the keypair before moving it to cold storage.
+
+## Limitations
+
+- 
