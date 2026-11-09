@@ -59,4 +59,5 @@ Results are written as a JSON key export containing the matched address, public 
 
 ## Limitations
 
-- Prefix or suffix length is limited by search difficulty; longer patterns can take a 
+- Prefix or suffix length is limited by search difficulty; longer patterns can take a very long time to find.
+- CUDA 
