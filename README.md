@@ -62,4 +62,4 @@ Results are written as a JSON key export containing the matched address, public 
 - Prefix or suffix length is limited by search difficulty; longer patterns can take a very long time to find.
 - CUDA and OpenCL performance depends on GPU driver support and available device memory.
 - The CPU fallback is slower than GPU kernels and is intended for small patterns or verification.
-- JSON key exports contain 
+- JSON key exports contain private keys; store them offline and restrict 
