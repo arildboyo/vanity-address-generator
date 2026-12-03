@@ -63,4 +63,5 @@ Results are written as a JSON key export containing the matched address, public 
 - CUDA and OpenCL performance depends on GPU driver support and available device memory.
 - The CPU fallback is slower than GPU kernels and is intended for small patterns or verification.
 - JSON key exports contain private keys; store them offline and restrict file permissions.
-- Supports Bitcoin Base58/bech32 and 
+- Supports Bitcoin Base58/bech32 and Ethereum address formats only.
+- Match results 
