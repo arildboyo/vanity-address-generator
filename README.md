@@ -65,4 +65,4 @@ Results are written as a JSON key export containing the matched address, public 
 - JSON key exports contain private keys; store them offline and restrict file permissions.
 - Supports Bitcoin Base58/bech32 and Ethereum address formats only.
 - Match results should be checked against an independent wallet before use.
-- OpenCL support requires a 
+- OpenCL support requires a compatible driver and runtime installed by 
