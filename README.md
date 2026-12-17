@@ -67,4 +67,4 @@ Results are written as a JSON key export containing the matched address, public 
 - Match results should be checked against an independent wallet before use.
 - OpenCL support requires a compatible driver and runtime installed by the operator.
 - CPU-only runs are practical only for short prefixes or suffixes.
-- 
+- Released under the MIT license; see [LICENSE](LICENSE).
